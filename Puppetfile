@@ -9,7 +9,8 @@ mod 'puppetlabs-bootstrap', '3.0.0'
 
 # Modules from Git
 mod 'node_migration',
-  git:    'https://github.com/mbrandt1802/node_migration.git',
+#  git:    'https://github.com/mbrandt1802/node_migration.git',
+  git:    'https://github.com/Phil-Friderici/node_migration.git',
   branch: 'sudo'
 
 
